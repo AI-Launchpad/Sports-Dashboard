@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:48:24.660Z",
+  "lastUpdated": "2026-12-19T19:59:30.308Z",
   "teams": {
     "sharks": {
       "key": "sharks",
@@ -469,8 +469,8 @@
                       "description": "Games Back",
                       "abbreviation": "GB",
                       "type": "gamesbehind",
-                      "value": 5,
-                      "displayValue": "5"
+                      "value": 3,
+                      "displayValue": "3"
                     },
                     {
                       "name": "gamesPlayed",
@@ -479,8 +479,8 @@
                       "description": "Number of Games Played",
                       "abbreviation": "GP",
                       "type": "gamesplayed",
-                      "value": 35,
-                      "displayValue": "35"
+                      "value": 36,
+                      "displayValue": "36"
                     },
                     {
                       "name": "losses",
@@ -509,8 +509,8 @@
                       "description": "Point Differential",
                       "abbreviation": "DIFF",
                       "type": "pointdifferential",
-                      "value": 45,
-                      "displayValue": "+45"
+                      "value": 48,
+                      "displayValue": "+48"
                     },
                     {
                       "name": "points",
@@ -519,8 +519,8 @@
                       "description": "Total Points",
                       "abbreviation": "PTS",
                       "type": "points",
-                      "value": 52,
-                      "displayValue": "52"
+                      "value": 54,
+                      "displayValue": "54"
                     },
                     {
                       "name": "pointsAgainst",
@@ -529,8 +529,8 @@
                       "description": "Goals Against",
                       "abbreviation": "GA",
                       "type": "pointsagainst",
-                      "value": 98,
-                      "displayValue": "98"
+                      "value": 100,
+                      "displayValue": "100"
                     },
                     {
                       "name": "pointsFor",
@@ -539,8 +539,8 @@
                       "description": "Goals For",
                       "abbreviation": "GF",
                       "type": "pointsfor",
-                      "value": 143,
-                      "displayValue": "143"
+                      "value": 148,
+                      "displayValue": "148"
                     },
                     {
                       "name": "streak",
@@ -549,8 +549,8 @@
                       "description": "Current Streak",
                       "abbreviation": "STRK",
                       "type": "streak",
-                      "value": 1,
-                      "displayValue": "W1"
+                      "value": 2,
+                      "displayValue": "W2"
                     },
                     {
                       "name": "wins",
@@ -559,8 +559,8 @@
                       "description": "Wins",
                       "abbreviation": "W",
                       "type": "wins",
-                      "value": 26,
-                      "displayValue": "26"
+                      "value": 27,
+                      "displayValue": "27"
                     },
                     {
                       "name": "overtimeLosses",
@@ -589,8 +589,8 @@
                       "description": "Goal Differential",
                       "abbreviation": "DIFF",
                       "type": "pointsdiff",
-                      "value": 45,
-                      "displayValue": "+45"
+                      "value": 48,
+                      "displayValue": "+48"
                     },
                     {
                       "name": "regLosses",
@@ -609,8 +609,8 @@
                       "description": "Number of Regulation Wins",
                       "abbreviation": "RW",
                       "type": "regwins",
-                      "value": 20,
-                      "displayValue": "20"
+                      "value": 21,
+                      "displayValue": "21"
                     },
                     {
                       "name": "rotLosses",
@@ -629,8 +629,8 @@
                       "description": "Number of Regulation and Overtime Wins",
                       "abbreviation": "ROW",
                       "type": "rotwins",
-                      "value": 24,
-                      "displayValue": "24"
+                      "value": 25,
+                      "displayValue": "25"
                     },
                     {
                       "name": "shootoutLosses",
@@ -660,8 +660,8 @@
                       "shortDisplayName": "Season",
                       "description": "Overall Record",
                       "type": "total",
-                      "summary": "26-9-0",
-                      "displayValue": "26-9-0, 52 PTS"
+                      "summary": "27-9-0",
+                      "displayValue": "27-9-0, 54 PTS"
                     },
                     {
                       "id": "2",
@@ -671,8 +671,8 @@
                       "shortDisplayName": "HOME",
                       "description": "Home Record",
                       "type": "home",
-                      "summary": "15-4-0",
-                      "displayValue": "15-4-0"
+                      "summary": "16-4-0",
+                      "displayValue": "16-4-0"
                     },
                     {
                       "id": "3",
@@ -2104,8 +2104,8 @@
                       "description": "Average Point Differential",
                       "abbreviation": "DIFF",
                       "type": "differential",
-                      "value": 0.3999999999999999,
-                      "displayValue": "+0.4"
+                      "value": 0.2999999999999998,
+                      "displayValue": "+0.3"
                     },
                     {
                       "name": "gamesBehind",
@@ -2124,8 +2124,8 @@
                       "description": "Number of Games Played",
                       "abbreviation": "GP",
                       "type": "gamesplayed",
-                      "value": 34,
-                      "displayValue": "34"
+                      "value": 35,
+                      "displayValue": "35"
                     },
                     {
                       "name": "losses",
@@ -2134,8 +2134,8 @@
                       "description": "Losses",
                       "abbreviation": "L",
                       "type": "losses",
-                      "value": 14,
-                      "displayValue": "14"
+                      "value": 15,
+                      "displayValue": "15"
                     },
                     {
                       "name": "playoffSeed",
@@ -2154,8 +2154,8 @@
                       "description": "Point Differential",
                       "abbreviation": "DIFF",
                       "type": "pointdifferential",
-                      "value": 13,
-                      "displayValue": "+13"
+                      "value": 10,
+                      "displayValue": "+10"
                     },
                     {
                       "name": "points",
@@ -2174,8 +2174,8 @@
                       "description": "Goals Against",
                       "abbreviation": "GA",
                       "type": "pointsagainst",
-                      "value": 105,
-                      "displayValue": "105"
+                      "value": 110,
+                      "displayValue": "110"
                     },
                     {
                       "name": "pointsFor",
@@ -2184,8 +2184,8 @@
                       "description": "Goals For",
                       "abbreviation": "GF",
                       "type": "pointsfor",
-                      "value": 118,
-                      "displayValue": "118"
+                      "value": 120,
+                      "displayValue": "120"
                     },
                     {
                       "name": "streak",
@@ -2194,8 +2194,8 @@
                       "description": "Current Streak",
                       "abbreviation": "STRK",
                       "type": "streak",
-                      "value": -1,
-                      "displayValue": "L1"
+                      "value": -2,
+                      "displayValue": "L2"
                     },
                     {
                       "name": "wins",
@@ -2234,8 +2234,8 @@
                       "description": "Goal Differential",
                       "abbreviation": "DIFF",
                       "type": "pointsdiff",
-                      "value": 13,
-                      "displayValue": "+13"
+                      "value": 10,
+                      "displayValue": "+10"
                     },
                     {
                       "name": "regLosses",
@@ -2244,8 +2244,8 @@
                       "description": "Number of Regulation Losses",
                       "abbreviation": "RL",
                       "type": "reglosses",
-                      "value": 13,
-                      "displayValue": "13"
+                      "value": 14,
+                      "displayValue": "14"
                     },
                     {
                       "name": "regWins",
@@ -2264,8 +2264,8 @@
                       "description": "Number of Regulation and Overtime Losses",
                       "abbreviation": "ROL",
                       "type": "rotlosses",
-                      "value": 14,
-                      "displayValue": "14"
+                      "value": 15,
+                      "displayValue": "15"
                     },
                     {
                       "name": "rotWins",
@@ -2305,8 +2305,8 @@
                       "shortDisplayName": "Season",
                       "description": "Overall Record",
                       "type": "total",
-                      "summary": "19-14-1",
-                      "displayValue": "19-14-1, 39 PTS"
+                      "summary": "19-15-1",
+                      "displayValue": "19-15-1, 39 PTS"
                     },
                     {
                       "id": "2",
@@ -2327,8 +2327,8 @@
                       "shortDisplayName": "AWAY",
                       "description": "Away Record",
                       "type": "road",
-                      "summary": "7-5-1",
-                      "displayValue": "7-5-1"
+                      "summary": "7-6-1",
+                      "displayValue": "7-6-1"
                     },
                     {
                       "id": "5",
