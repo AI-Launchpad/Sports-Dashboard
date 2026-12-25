@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T21:44:41.250Z",
+  "lastUpdated": "2026-12-25T16:06:14.252Z",
   "teams": {
     "sharks": {
       "key": "sharks",
@@ -12341,8 +12341,8 @@
                       "description": "Point Differential",
                       "abbreviation": "DIFF",
                       "type": "differential",
-                      "value": 28,
-                      "displayValue": "+28"
+                      "value": 32,
+                      "displayValue": "+32"
                     },
                     {
                       "name": "gamesBehind",
@@ -12351,8 +12351,8 @@
                       "description": "Games Back",
                       "abbreviation": "GB",
                       "type": "gamesbehind",
-                      "value": 7,
-                      "displayValue": "7"
+                      "value": 6.5,
+                      "displayValue": "6.5"
                     },
                     {
                       "name": "losses",
@@ -12381,8 +12381,8 @@
                       "description": "Point Differential",
                       "abbreviation": "DIFF",
                       "type": "pointdifferential",
-                      "value": 28,
-                      "displayValue": "+28"
+                      "value": 32,
+                      "displayValue": "+32"
                     },
                     {
                       "name": "pointsAgainst",
@@ -12391,8 +12391,8 @@
                       "description": "Total Points Against",
                       "abbreviation": "PA",
                       "type": "pointsagainst",
-                      "value": 296,
-                      "displayValue": "296"
+                      "value": 309,
+                      "displayValue": "309"
                     },
                     {
                       "name": "pointsFor",
@@ -12401,8 +12401,8 @@
                       "description": "Total Points For",
                       "abbreviation": "PF",
                       "type": "pointsfor",
-                      "value": 324,
-                      "displayValue": "324"
+                      "value": 341,
+                      "displayValue": "341"
                     },
                     {
                       "name": "streak",
@@ -12411,8 +12411,8 @@
                       "description": "Current Streak",
                       "abbreviation": "STRK",
                       "type": "streak",
-                      "value": -3,
-                      "displayValue": "L3"
+                      "value": 1,
+                      "displayValue": "W1"
                     },
                     {
                       "name": "ties",
@@ -12431,8 +12431,8 @@
                       "description": "Winning Percentage",
                       "abbreviation": "PCT",
                       "type": "winpercent",
-                      "value": 0.35714287,
-                      "displayValue": ".357"
+                      "value": 0.4,
+                      "displayValue": ".400"
                     },
                     {
                       "name": "wins",
@@ -12441,8 +12441,8 @@
                       "description": "Wins",
                       "abbreviation": "W",
                       "type": "wins",
-                      "value": 5,
-                      "displayValue": "5"
+                      "value": 6,
+                      "displayValue": "6"
                     },
                     {
                       "name": "divisionLosses",
@@ -12506,8 +12506,8 @@
                       "name": "overall",
                       "abbreviation": "Any",
                       "type": "total",
-                      "summary": "5-9",
-                      "displayValue": "5-9"
+                      "summary": "6-9",
+                      "displayValue": "6-9"
                     },
                     {
                       "id": "13",
@@ -12526,8 +12526,8 @@
                       "shortDisplayName": "AWAY",
                       "description": "Away Record",
                       "type": "road",
-                      "summary": "3-4",
-                      "displayValue": "3-4"
+                      "summary": "4-4",
+                      "displayValue": "4-4"
                     },
                     {
                       "id": "17",
@@ -18143,8 +18143,8 @@
                       "description": "Point Differential",
                       "abbreviation": "DIFF",
                       "type": "differential",
-                      "value": -105,
-                      "displayValue": "-105"
+                      "value": -109,
+                      "displayValue": "-109"
                     },
                     {
                       "name": "gamesBehind",
@@ -18153,8 +18153,8 @@
                       "description": "Games Back",
                       "abbreviation": "GB",
                       "type": "gamesbehind",
-                      "value": 9,
-                      "displayValue": "9"
+                      "value": 9.5,
+                      "displayValue": "9.5"
                     },
                     {
                       "name": "losses",
@@ -18163,8 +18163,8 @@
                       "description": "Losses",
                       "abbreviation": "L",
                       "type": "losses",
-                      "value": 10,
-                      "displayValue": "10"
+                      "value": 11,
+                      "displayValue": "11"
                     },
                     {
                       "name": "playoffSeed",
@@ -18183,8 +18183,8 @@
                       "description": "Point Differential",
                       "abbreviation": "DIFF",
                       "type": "pointdifferential",
-                      "value": -105,
-                      "displayValue": "-105"
+                      "value": -109,
+                      "displayValue": "-109"
                     },
                     {
                       "name": "pointsAgainst",
@@ -18193,8 +18193,8 @@
                       "description": "Total Points Against",
                       "abbreviation": "PA",
                       "type": "pointsagainst",
-                      "value": 366,
-                      "displayValue": "366"
+                      "value": 383,
+                      "displayValue": "383"
                     },
                     {
                       "name": "pointsFor",
@@ -18203,8 +18203,8 @@
                       "description": "Total Points For",
                       "abbreviation": "PF",
                       "type": "pointsfor",
-                      "value": 261,
-                      "displayValue": "261"
+                      "value": 274,
+                      "displayValue": "274"
                     },
                     {
                       "name": "streak",
@@ -18213,8 +18213,8 @@
                       "description": "Current Streak",
                       "abbreviation": "STRK",
                       "type": "streak",
-                      "value": -3,
-                      "displayValue": "L3"
+                      "value": -4,
+                      "displayValue": "L4"
                     },
                     {
                       "name": "ties",
@@ -18233,8 +18233,8 @@
                       "description": "Winning Percentage",
                       "abbreviation": "PCT",
                       "type": "winpercent",
-                      "value": 0.2857143,
-                      "displayValue": ".286"
+                      "value": 0.26666668,
+                      "displayValue": ".267"
                     },
                     {
                       "name": "wins",
@@ -18308,8 +18308,8 @@
                       "name": "overall",
                       "abbreviation": "Any",
                       "type": "total",
-                      "summary": "4-10",
-                      "displayValue": "4-10"
+                      "summary": "4-11",
+                      "displayValue": "4-11"
                     },
                     {
                       "id": "13",
@@ -18318,8 +18318,8 @@
                       "shortDisplayName": "HOME",
                       "description": "Home Record",
                       "type": "home",
-                      "summary": "2-6",
-                      "displayValue": "2-6"
+                      "summary": "2-7",
+                      "displayValue": "2-7"
                     },
                     {
                       "id": "14",
